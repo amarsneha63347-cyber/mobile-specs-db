@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Motorola Edge 70 Neo",
+    "img": "",
+    "price": "₹37,999",
+    "memory": "12GB LPDDR5X RAM • 256GB UFS 3.1 Storage",
+    "display": "6.4\" 1.5K pOLED LTPO, 120Hz",
+    "processor": "MediaTek Dimensity 7300X",
+    "camera": "Rear: 50MP Sony LYTIA + 13MP + 10MP | Front: 32MP",
+    "battery": "4500 mAh",
+    "charging": "68W TurboPower • 15W Wireless",
+    "os": "Android 15 (Hello UI)",
+    "dimensionsWeight": "154.1 x 71.2 x 8.1 mm • 171 g",
+    "connectivity": "Wi-Fi 6E • Bluetooth 5.4 • 5G",
+    "protection": "IP68 + MIL-STD-810H • NFC: Yes",
+    "sensors": "In-Display Fingerprint, Gyro, Compass"
+  }
+]
